@@ -6,11 +6,10 @@ The package is prepared for local review. Public redistribution requires the cle
 
 ## Local validation on Linux
 
-Use a Git LFS-hydrated checkout, Linux x86-64 with glibc 2.31 or later, and CPython 3.13. From the repository root:
+Use Linux x86-64 with glibc 2.31 or later and CPython 3.13. If you cloned an approved remote and received pointers, run `git lfs pull` first. The prepared local candidate already contains the hydrated files. From the repository root:
 
 ```sh
 git lfs install --local
-git lfs pull
 git lfs fsck
 python3.13 -m venv .venv
 . .venv/bin/activate
@@ -37,4 +36,4 @@ The full notebook-parity suite remains in the private workspace and uses the pri
 | `tests/` | Artifact, Git LFS, offline inference, UI, and optional browser checks |
 | `docs/`, `licenses/` | Architectures, design system, validation record, and upstream notices |
 
-Dataset citation and BERTürk attribution are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+See the [local validation record](docs/VALIDATION.md) and the [dataset and BERTürk notices](THIRD_PARTY_NOTICES.md).
