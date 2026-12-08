@@ -1,0 +1,107 @@
+{
+  "simple_rnn": {
+    "matrix": [
+      [
+        3761,
+        743,
+        101
+      ],
+      [
+        305,
+        3225,
+        433
+      ],
+      [
+        66,
+        610,
+        4409
+      ]
+    ],
+    "source": "04_Final_Test_Evaluation.ipynb",
+    "cell_index": 4
+  },
+  "lstm": {
+    "matrix": [
+      [
+        3896,
+        619,
+        90
+      ],
+      [
+        339,
+        3164,
+        460
+      ],
+      [
+        66,
+        491,
+        4528
+      ]
+    ],
+    "source": "04_Final_Test_Evaluation.ipynb",
+    "cell_index": 6
+  },
+  "bilstm": {
+    "matrix": [
+      [
+        4055,
+        474,
+        76
+      ],
+      [
+        499,
+        3006,
+        458
+      ],
+      [
+        87,
+        493,
+        4505
+      ]
+    ],
+    "source": "04_Final_Test_Evaluation.ipynb",
+    "cell_index": 8
+  },
+  "textcnn": {
+    "matrix": [
+      [
+        3836,
+        674,
+        95
+      ],
+      [
+        313,
+        3193,
+        457
+      ],
+      [
+        66,
+        537,
+        4482
+      ]
+    ],
+    "source": "04_Final_Test_Evaluation.ipynb",
+    "cell_index": 10
+  },
+  "berturk": {
+    "matrix": [
+      [
+        4134,
+        409,
+        62
+      ],
+      [
+        390,
+        3121,
+        452
+      ],
+      [
+        36,
+        349,
+        4700
+      ]
+    ],
+    "source": "04_Final_Test_Evaluation.ipynb",
+    "cell_index": 12
+  }
+}

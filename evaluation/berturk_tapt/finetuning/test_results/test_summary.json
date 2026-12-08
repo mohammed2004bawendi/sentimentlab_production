@@ -1,0 +1,31 @@
+{
+  "model": "BERTurk + TAPT",
+  "dataset": "test",
+  "test_samples": 13653,
+  "accuracy": 0.8800263678312459,
+  "macro_f1": 0.8750173508702964,
+  "baseline_accuracy": 0.8756,
+  "baseline_macro_f1": 0.8703,
+  "accuracy_difference": 0.0044263678312458365,
+  "macro_f1_difference": 0.004717350870296455,
+  "class_metrics": {
+    "Negative": {
+      "precision": 0.9125027759271597,
+      "recall": 0.8922909880564603,
+      "f1": 0.9022837066315327,
+      "support": 4605
+    },
+    "Neutral": {
+      "precision": 0.8039413845376453,
+      "recall": 0.802927075447893,
+      "f1": 0.8034339098598662,
+      "support": 3963
+    },
+    "Positive": {
+      "precision": 0.9098613251155624,
+      "recall": 0.9290068829891839,
+      "f1": 0.9193344361194902,
+      "support": 5085
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "train": {
+    "Negative": 36835,
+    "Neutral": 31707,
+    "Positive": 40676
+  },
+  "validation": {
+    "Neutral": 3964,
+    "Positive": 5084,
+    "Negative": 4604
+  },
+  "test": {
+    "Neutral": 3963,
+    "Positive": 5085,
+    "Negative": 4605
+  }
+}

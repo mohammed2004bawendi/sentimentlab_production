@@ -1,0 +1,3 @@
+Model,Test Accuracy,Test Macro-F1
+BERTurk (Original),0.8756,0.8703
+BERTurk + TAPT,0.8800263678312459,0.8750173508702964

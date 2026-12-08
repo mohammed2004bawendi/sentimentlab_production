@@ -1,0 +1,10 @@
+{
+    "vocab_size": 30002,
+    "max_len": 64,
+    "batch_size": 64,
+    "label_map": {
+        "Negative": 0,
+        "Neutral": 1,
+        "Positive": 2
+    }
+}

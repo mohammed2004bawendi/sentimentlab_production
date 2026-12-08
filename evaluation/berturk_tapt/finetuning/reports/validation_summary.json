@@ -1,0 +1,9 @@
+{
+  "model": "BERTurk + TAPT",
+  "dataset": "validation",
+  "samples": 13652,
+  "accuracy": 0.8818488133606798,
+  "macro_f1": 0.8774926222008245,
+  "baseline_macro_f1": 0.8754,
+  "best_checkpoint": "checkpoint-17000"
+}

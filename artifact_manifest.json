@@ -1,0 +1,62 @@
+{
+  "models/best_berturk/config.json": {
+    "bytes": 898,
+    "sha256": "8e5c4039acc06017d09f08bbfb52cd244600a3fd2cf0b959f6ccb7c198d7eb75"
+  },
+  "models/best_berturk/model.safetensors": {
+    "bytes": 442502140,
+    "sha256": "35238539354fe11faae7907307f65bd7b26cb55f3cd120c8c3b79ca32d3f5abe"
+  },
+  "models/best_berturk/tokenizer_config.json": {
+    "bytes": 370,
+    "sha256": "4e5738ad97f034b944ce8b7b8c3165f7a6333b524b7b77044f7e9e9b963f4dea"
+  },
+  "models/best_berturk/tokenizer.json": {
+    "bytes": 754623,
+    "sha256": "f8cdb1cb2dee5c9cbfe6c616bde8c9e24c44a00abc531fc22761dab784507b92"
+  },
+  "models/berturk_tapt/finetuning/best_model/config.json": {
+    "bytes": 894,
+    "sha256": "7789ec4f82a5363c637e30f71b24085a9427d182595ab533e8757dd19a99f889"
+  },
+  "models/berturk_tapt/finetuning/best_model/model.safetensors": {
+    "bytes": 442502140,
+    "sha256": "64ac6a8bb951f31d6d4221640d0dc3c6259071957c4812b3d807fea5322e1827"
+  },
+  "models/berturk_tapt/finetuning/best_model/label_mapping.json": {
+    "bytes": 52,
+    "sha256": "74f6fd7a6d9ba11a5c37392e9d1cb47622e487c5d01d4a9c63cc224448532ab8"
+  },
+  "models/berturk_tapt/finetuning/best_model/tokenizer.json": {
+    "bytes": 754623,
+    "sha256": "f8cdb1cb2dee5c9cbfe6c616bde8c9e24c44a00abc531fc22761dab784507b92"
+  },
+  "models/berturk_tapt/finetuning/best_model/tokenizer_config.json": {
+    "bytes": 476,
+    "sha256": "8def56e1694eda9d716ce2a582684b23bc654f2e35b74ff19999dafbfa364f2c"
+  },
+  "models/classic/best_simple_rnn.pt": {
+    "bytes": 15497517,
+    "sha256": "3673b5fe0d3604974e6c719e79aa076d721f2ce4744eff5d4c3d218d0abe2c81"
+  },
+  "models/classic/best_lstm.pt": {
+    "bytes": 15893809,
+    "sha256": "fe6e6cadde87ac8c5bc2a2fdd334be1e671fe0d09e1f8bcaae58c914d59734b9"
+  },
+  "models/classic/best_bilstm.pt": {
+    "bytes": 16424133,
+    "sha256": "6eace3fef26c6b76980c86a00c0dadf7de42c9a5f23481643d83b11b600d71b9"
+  },
+  "models/classic/best_textcnn.pt": {
+    "bytes": 16157652,
+    "sha256": "fdd9c489e82c7774200ec892514a73b0f459282aff00610fa8c9bfccd2789161"
+  },
+  "models/classic/word2idx.json": {
+    "bytes": 589938,
+    "sha256": "ffe600321cd7a5f169873fe01db325e917ca156221fc10bf9b8fd12fd7af1f93"
+  },
+  "models/classic/pipeline_config.json": {
+    "bytes": 161,
+    "sha256": "c6e85429bec78d070295ce315d51071fe2c06316a3cfc951584de564c9915e27"
+  }
+}

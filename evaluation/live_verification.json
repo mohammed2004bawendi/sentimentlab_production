@@ -1,0 +1,30 @@
+{
+  "device": "CPU",
+  "torch_threads": 4,
+  "models": {
+    "tapt_berturk": {
+      "parameter_count": 110619651,
+      "weight_bytes": 442502140
+    },
+    "berturk": {
+      "parameter_count": 110619651,
+      "weight_bytes": 442502140
+    },
+    "simple_rnn": {
+      "parameter_count": 3873667,
+      "weight_bytes": 15497517
+    },
+    "lstm": {
+      "parameter_count": 3972739,
+      "weight_bytes": 15893809
+    },
+    "bilstm": {
+      "parameter_count": 4105219,
+      "weight_bytes": 16424133
+    },
+    "textcnn": {
+      "parameter_count": 4038403,
+      "weight_bytes": 16157652
+    }
+  }
+}

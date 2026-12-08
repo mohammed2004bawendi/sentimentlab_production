@@ -1,0 +1,11 @@
+# Linux x86-64, CPython 3.13. Resolve with Debian 11 / glibc 2.31 wheel tags.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl
+transformers==5.7.0
+tokenizers==0.22.2
+safetensors==0.7.0
+streamlit==1.68.0
+plotly==7.2.0
+pandas==2.2.3
+numpy==2.2.3
+scikit-learn==1.6.1
+psutil==7.0.0

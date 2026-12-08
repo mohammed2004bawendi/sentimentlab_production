@@ -1,0 +1,7 @@
+* text=auto eol=lf
+models/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+models/classic/*.pt filter=lfs diff=lfs merge=lfs -text
+# Preserve exact artifact bytes on every checkout, including configuration JSON.
+models/**/*.json -text
+evaluation/** -text
+licenses/** -text

@@ -1,0 +1,2 @@
+Model,Best_Epoch,Val_Accuracy,Val_Macro_Precision,Val_Macro_Recall,Val_Macro_F1,Negative_F1,Neutral_F1,Positive_F1
+BERTurk,2,0.880384,0.875841,0.875029,0.875366,0.9018,0.8053,0.919
